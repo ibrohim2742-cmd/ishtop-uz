@@ -1,0 +1,1244 @@
+* {
+    box-sizing: border-box;
+}
+
+.groups-page {
+    min-height: 100vh;
+    padding: 14px 22px;
+    background: #090909;
+    color: #eee;
+    font-family: Georgia, serif;
+}
+
+
+/* TOPBAR */
+
+.topbar {
+    height: 64px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 28px;
+
+    padding: 0 18px;
+
+    border: 1px solid #242424;
+    border-radius: 20px;
+
+    background: #0c0c0c;
+}
+
+
+.sidebar-btn,
+.theme-btn {
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid #292929;
+    border-radius: 13px;
+
+    background: #171717;
+    color: #ddd;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+
+.search {
+    width: 440px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 0 16px;
+
+    border: 1px solid #303030;
+    border-radius: 13px;
+
+    color: #777;
+}
+
+
+.server {
+    margin-left: auto;
+
+    padding: 9px 14px;
+
+    border: 1px solid #075d42;
+    border-radius: 20px;
+
+    color: #00c98b;
+
+    font-size: 13px;
+}
+
+.server span {
+    color: #00c98b;
+}
+
+
+/* HERO */
+
+.groups-hero {
+
+    margin-top: 28px;
+
+    min-height: 175px;
+
+    padding: 32px;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 20px;
+
+    position: relative;
+
+    border: 1px solid #282828;
+
+    border-radius: 32px;
+
+    background:
+        radial-gradient(
+            circle at 90% 20%,
+            #24143e,
+            transparent 45%
+        ),
+        linear-gradient(
+            120deg,
+            #151515,
+            #15151b
+        );
+}
+
+
+.hero-icon {
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 17px;
+
+    background: #7227ff;
+
+    color: white;
+
+    font-size: 28px;
+}
+
+
+.hero-label {
+
+    display: inline-block;
+
+    padding: 4px 10px;
+
+    border-radius: 15px;
+
+    background: #29292b;
+
+    font-size: 13px;
+}
+
+
+.groups-hero h1 {
+
+    margin: 12px 0 8px;
+
+    font-size: 36px;
+}
+
+
+.groups-hero p {
+
+    margin: 0;
+
+    color: #999;
+
+    font-size: 15px;
+}
+
+
+.refresh {
+
+    position: absolute;
+
+    right: 32px;
+    top: 40px;
+
+    padding: 10px 16px;
+
+    border: 1px solid #3a3a3a;
+
+    border-radius: 20px;
+
+    background: #1b1b1d;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+
+/* STATS */
+
+.group-stats {
+
+    margin-top: 22px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+}
+
+
+.group-stat {
+
+    min-height: 95px;
+
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    border: 1px solid #252525;
+
+    border-radius: 17px;
+
+    background: #151515;
+}
+
+
+.stat-icon {
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    font-size: 22px;
+}
+
+
+.purple {
+    background: #24134b;
+    color: #8b42ff;
+}
+
+.blue {
+    background: #162943;
+    color: #438eff;
+}
+
+.violet {
+    background: #251747;
+    color: #9a55ff;
+}
+
+
+.group-stat span {
+
+    display: block;
+
+    color: #999;
+
+    font-size: 13px;
+
+    margin-bottom: 7px;
+}
+
+
+.group-stat strong {
+
+    display: block;
+
+    font-size: 20px;
+
+    color: #eee;
+}
+
+
+/* GROUP CARD */
+
+.group-card {
+
+    width: 58%;
+
+    margin-top: 18px;
+
+    border: 1px solid #292929;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    background: #151515;
+}
+
+
+.group-header {
+
+    min-height: 92px;
+
+    padding: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    background:
+        linear-gradient(
+            110deg,
+            #211b29,
+            #18161c
+        );
+
+    border-bottom: 1px solid #292929;
+}
+
+
+.group-header h2 {
+
+    margin: 0 0 8px;
+
+    font-size: 18px;
+}
+
+
+.group-header p {
+
+    margin: 0;
+
+    color: #999;
+
+    font-size: 13px;
+}
+
+
+.position {
+
+    padding: 6px 10px;
+
+    border-radius: 15px;
+
+    background: #281d46;
+
+    color: #a978ff;
+
+    font-size: 12px;
+}
+
+
+.group-content {
+
+    padding: 25px;
+}
+
+
+/* NUMBERS */
+
+.numbers {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 10px;
+}
+
+
+.numbers > div {
+
+    padding: 18px;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    background: #202020;
+}
+
+
+.numbers span {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #999;
+
+    font-size: 12px;
+}
+
+
+.numbers strong {
+
+    font-size: 23px;
+}
+
+
+/* PERCENT */
+
+.percent {
+
+    margin-top: 20px;
+}
+
+
+.percent-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 9px;
+
+    color: #999;
+
+    font-size: 13px;
+}
+
+
+.percent-title b {
+
+    color: white;
+}
+
+
+.percent-line {
+
+    width: 100%;
+    height: 5px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #252525;
+}
+
+
+.percent-line i {
+
+    display: block;
+
+    width: 45%;
+    height: 100%;
+
+    border-radius: 10px;
+
+    background: #eee;
+}
+
+
+/* INFO */
+
+.info {
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    border-radius: 14px;
+
+    background: #202020;
+
+    color: #999;
+
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .group-stats {
+
+        grid-template-columns: 1fr;
+    }
+
+    .group-card {
+
+        width: 100%;
+    }
+
+    .search {
+
+        width: 250px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .groups-page {
+
+        padding: 10px;
+    }
+
+    .topbar {
+
+        gap: 8px;
+    }
+
+    .search {
+
+        width: 100%;
+    }
+
+    .server {
+
+        display: none;
+    }
+
+    .groups-hero {
+
+        padding: 22px;
+
+        flex-direction: column;
+    }
+
+    .refresh {
+
+        position: static;
+    }
+
+    .numbers {
+
+        grid-template-columns: 1fr;
+    }
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #080808;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* BUTUN SAYT */
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    gap: 18px;
+
+    padding: 12px;
+}
+
+
+/* =========================
+   CHAP SIDEBAR
+========================= */
+
+.sidebar {
+    width: 355px;
+    min-width: 355px;
+    height: calc(100vh - 24px);
+
+    padding: 30px 18px;
+
+    background: #18191a;
+
+    border: 1px solid #353638;
+    border-radius: 30px;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+
+/* LOGO */
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 5px 12px 27px;
+
+    border-bottom: 1px solid #333;
+}
+
+.logo-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 17px;
+
+    background: #292231;
+
+    color: #a66cff;
+
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-box h2 {
+    font-size: 25px;
+}
+
+.logo-box p {
+    margin-top: 5px;
+
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* USER */
+
+.user-card {
+    margin: 23px 6px 45px;
+
+    height: 84px;
+
+    padding: 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    border-radius: 22px;
+
+    background: #242526;
+}
+
+.user-avatar {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #2a203b;
+
+    color: #a66cff;
+    font-weight: bold;
+}
+
+.user-card h3 {
+    font-size: 16px;
+}
+
+.user-card p {
+    margin-top: 5px;
+
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* MENU */
+
+.menu-title {
+    margin-left: 48px;
+    margin-bottom: 14px;
+
+    color: #858585;
+
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-item {
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    border-radius: 18px;
+
+    color: #999;
+
+    cursor: pointer;
+}
+
+.menu-item span {
+    font-size: 21px;
+}
+
+.menu-item p {
+    font-size: 16px;
+}
+
+.menu-item.active {
+    background: #2b2731;
+
+    border: 1px solid #4d4655;
+
+    color: #fff;
+}
+
+.menu-item:hover {
+    background: #242426;
+    color: #fff;
+}
+
+
+/* PASTKI PROFIL */
+
+.bottom-user {
+    position: absolute;
+
+    left: 18px;
+    right: 18px;
+    bottom: 17px;
+
+    height: 74px;
+
+    padding: 9px 13px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    border: 1px solid #303234;
+    border-radius: 20px;
+
+    background: #202123;
+}
+
+.bottom-avatar {
+    width: 47px;
+    height: 47px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #29203b;
+
+    color: #a56cff;
+
+    font-weight: bold;
+}
+
+.bottom-info {
+    flex: 1;
+}
+
+.bottom-info b {
+    display: block;
+    font-size: 13px;
+}
+
+.bottom-info span {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #777;
+    font-size: 12px;
+}
+
+.dots {
+    color: #777;
+    font-size: 23px;
+}
+
+
+/* =========================
+   O'NG TOMON
+========================= */
+
+.main {
+    flex: 1;
+    min-width: 0;
+
+    padding: 4px 10px 40px;
+}
+
+
+/* TOPBAR */
+
+.topbar {
+    width: 100%;
+    height: 64px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 0 18px;
+
+    border: 1px solid #252525;
+    border-radius: 20px;
+
+    background: #0d0d0d;
+}
+
+.side-btn,
+.theme {
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid #303030;
+    border-radius: 13px;
+
+    background: #171717;
+
+    color: #fff;
+}
+
+.search {
+    width: 440px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 15px;
+
+    border: 1px solid #303030;
+    border-radius: 13px;
+
+    color: #777;
+}
+
+.server {
+    margin-left: auto;
+
+    padding: 9px 14px;
+
+    border: 1px solid #075c42;
+    border-radius: 20px;
+
+    color: #00c98b;
+
+    font-size: 12px;
+}
+
+
+/* HERO */
+
+.hero {
+    width: 100%;
+    min-height: 175px;
+
+    margin-top: 28px;
+    padding: 32px;
+
+    position: relative;
+
+    display: flex;
+    gap: 20px;
+
+    border: 1px solid #292929;
+    border-radius: 32px;
+
+    background:
+        radial-gradient(
+            circle at 90% 30%,
+            #281344,
+            transparent 48%
+        ),
+        #151515;
+}
+
+.hero-icon {
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 17px;
+
+    background: #7025f5;
+
+    font-size: 27px;
+}
+
+.label {
+    display: inline-block;
+
+    padding: 5px 11px;
+
+    border-radius: 15px;
+
+    background: #292929;
+}
+
+.hero h1 {
+    margin-top: 10px;
+    margin-bottom: 8px;
+
+    font-family: Georgia, serif;
+    font-size: 38px;
+}
+
+.hero p {
+    color: #999;
+    font-size: 14px;
+}
+
+.refresh {
+    position: absolute;
+
+    top: 40px;
+    right: 32px;
+
+    padding: 10px 16px;
+
+    border: 1px solid #414141;
+    border-radius: 20px;
+
+    background: #1b1b1b;
+
+    color: #fff;
+}
+
+
+/* STATISTIKA */
+
+.stats {
+    width: 100%;
+
+    margin-top: 22px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 12px;
+}
+
+.stat-card {
+    min-height: 100px;
+
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    border: 1px solid #292929;
+    border-radius: 17px;
+
+    background: #151515;
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background: #26134c;
+    color: #a66cff;
+}
+
+.stat-card span {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #999;
+    font-size: 13px;
+}
+
+.stat-card strong {
+    font-size: 20px;
+}
+
+
+/* GURUH */
+
+.group-card {
+    width: 65%;
+
+    margin-top: 18px;
+
+    overflow: hidden;
+
+    border: 1px solid #292929;
+    border-radius: 18px;
+
+    background: #151515;
+}
+
+.group-header {
+    padding: 25px;
+
+    display: flex;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #292929;
+
+    background: #1d1823;
+}
+
+.group-header h2 {
+    font-family: Georgia, serif;
+}
+
+.group-header p {
+    margin-top: 7px;
+
+    color: #999;
+}
+
+.position {
+    padding: 6px 11px;
+
+    height: 28px;
+
+    border-radius: 15px;
+
+    background: #291b48;
+    color: #a56cff;
+}
+
+.group-body {
+    padding: 25px;
+}
+
+.scores {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 10px;
+}
+
+.scores div {
+    padding: 17px;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    background: #202020;
+}
+
+.scores span {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #999;
+    font-size: 12px;
+}
+
+.scores strong {
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.percent {
+    margin-top: 20px;
+}
+
+.percent-top {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 9px;
+
+    color: #999;
+}
+
+.percent-bar {
+    width: 100%;
+    height: 5px;
+
+    background: #282828;
+
+    border-radius: 10px;
+}
+
+.percent-bar i {
+    display: block;
+
+    width: 45%;
+    height: 100%;
+
+    background: #fff;
+
+    border-radius: 10px;
+}
+
+.info {
+    margin-top: 20px;
+
+    padding: 15px;
+
+    border-radius: 14px;
+
+    background: #202020;
+
+    color: #999;
+}
+
+
+/* =========================
+   TELEFON
+========================= */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 280px;
+        min-width: 280px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .group-card {
+        width: 100%;
+    }
+
+    .search {
+        width: 250px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .app {
+        display: block;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        width: 100%;
+        padding: 10px;
+    }
+}
+/* ===== JOYLASHUVNI TO'G'IRLASH ===== */
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 18px;
+    padding: 12px !important;
+    background: #080808;
+}
+
+/* CHAP SIDEBAR */
+.sidebar {
+    flex: 0 0 355px !important;
+    width: 355px !important;
+    min-width: 355px !important;
+    height: calc(100vh - 24px) !important;
+
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+
+    margin: 0 !important;
+}
+
+/* O'NG TOMON */
+.main {
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 4px 10px 40px !important;
+}
+
+/* TOPBAR */
+.topbar {
+    width: 100% !important;
+}
+
+/* HERO */
+.hero {
+    width: 100% !important;
+}
+
+/* STATISTIKA */
+.stats {
+    width: 100% !important;
+}
+
+/* MOBIL */
+@media (max-width: 700px) {
+
+    body {
+        display: block !important;
+    }
+
+    .sidebar {
+        display: none !important;
+    }
+
+    .main {
+        width: 100% !important;
+    }
+}

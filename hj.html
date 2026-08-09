@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ish top uz</title>
+    <link rel="stylesheet" href="./hj.css">
+</head>
+<body style="background-color: black;">
+    <div class="app">
+
+    <!-- CHAP SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">IT</div>
+            <div>
+                <h2>IshTop</h2>
+                <p>Ish topish platformasi</p>
+            </div>
+        </div>
+
+        <div class="user-box">
+            <div class="user-avatar">IS</div>
+            <div>
+                <h3>Ibrohim</h3>
+                <p>Ish izlovchi</p>
+            </div>
+        </div>
+
+        <div class="menu-title">ASOSIY</div>
+
+        <nav class="menu">
+
+            <a href="./kirish.html" class="menu-item active">
+                <span>▦</span>
+                <b>Boshqaruv paneli</b>
+            </a>
+
+            <a href="./guruxlar.html" class="menu-item">
+                <span>⌕</span>
+                <b>Ish qidirish</b>
+            </a>
+
+            <a href="./hj.html" class="menu-item">
+                <span>♡</span>
+                <b>Saqlangan ishlar</b>
+            </a>
+
+            <a href="./reyt.html" class="menu-item">
+                <span>▤</span>
+                <b>Arizalarim</b>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>✉</span>
+                <b>Xabarlar</b>
+            </a>
+
+        </nav>
+
+        <div class="profile">
+            <div class="profile-avatar">IS</div>
+            <div class="profile-info">
+                <strong>Ibrohim Sultonov</strong>
+                <small>Web Developer</small>
+            </div>
+            <span class="dots">⋮</span>
+        </div>
+
+    </aside>
+
+
+    <!-- ASOSIY QISM -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <button class="sidebar-btn" id="sidebarBtn">◧</button>
+
+            <div class="search">
+                <span>⌕</span>
+                <input type="text" placeholder="Qidirish...">
+            </div>
+
+            <div class="server">
+                <span></span>
+                Server ishlayapti
+            </div>
+
+            <button class="theme-btn" id="themeBtn">☀</button>
+        </div>
+
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-icon">▣</div>
+
+            <div>
+                <div class="label">Davomatim</div>
+                <h1>Oylik davomat nazorati</h1>
+                <p>
+                    Joriy oy bo‘yicha qatnashgan, kechikkan
+                    va qoldirilgan darslaringiz.
+                </p>
+            </div>
+
+            <button class="refresh" id="refreshBtn">
+                ↻ Yangilash
+            </button>
+        </section>
+
+
+        <!-- DAVOMAT -->
+        <section class="attendance-grid">
+
+            <div class="attendance-card">
+
+                <div class="card-header green">
+                    <h2>▣ &nbsp; Davomat</h2>
+                    <span>2026 M08</span>
+                </div>
+
+                <div class="attendance-body">
+
+                    <div class="attendance-title">
+                        <div>
+                            <p>Qatnashish darajasi</p>
+                            <strong id="percent">100%</strong>
+                        </div>
+
+                        <span>1 ta belgilangan dars</span>
+                    </div>
+
+                    <div class="progress">
+                        <div id="progressBar"></div>
+                    </div>
+
+                    <div class="stats">
+
+                        <div class="stat">
+                            <span class="dot green-dot"></span>
+                            <p>Qatnashgan</p>
+                            <strong id="present">1</strong>
+                        </div>
+
+                        <div class="stat">
+                            <span class="dot orange-dot"></span>
+                            <p>Kechikkan</p>
+                            <strong id="late">0</strong>
+                        </div>
+
+                        <div class="stat">
+                            <span class="dot blue-dot"></span>
+                            <p>Sababli</p>
+                            <strong id="excused">0</strong>
+                        </div>
+
+                        <div class="stat">
+                            <span class="dot red-dot"></span>
+                            <p>Qoldirgan</p>
+                            <strong id="absent">0</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- IZOH -->
+            <div class="info-card">
+
+                <div class="card-header">
+                    <h2>Ko‘rsatkich izohi</h2>
+                </div>
+
+                <div class="info-list">
+
+                    <div class="info-item">
+                        <span class="info-icon green-text">✓</span>
+                        <span>Qatnashgan</span>
+                        <strong>1 ta</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon orange-text">◷</span>
+                        <span>Kechikkan</span>
+                        <strong>0 ta</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon red-text">×</span>
+                        <span>Sababsiz qoldirilgan</span>
+                        <strong>0 ta</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon blue-text">♙</span>
+                        <span>Sababli qoldirilgan</span>
+                        <strong>0 ta</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+    <div class="attendance-page">
+
+    <div class="attendance-hero">
+        <div class="attendance-icon">▣</div>
+
+        <div>
+            <span class="page-label">Davomatim</span>
+            <h1>Oylik davomat nazorati</h1>
+            <p>Joriy oy bo‘yicha qatnashgan, kechikkan va qoldirilgan darslaringiz.</p>
+        </div>
+
+        <button class="refresh-btn" onclick="refreshAttendance()">
+            ↻ Yangilash
+        </button>
+    </div>
+
+
+    <div class="attendance-grid">
+
+        <div class="attendance-card">
+
+            <div class="card-header">
+                <h2>▣ Davomat</h2>
+                <span>2026 M08</span>
+            </div>
+
+            <div class="attendance-content">
+
+                <div class="attendance-title">
+                    <div>
+                        <p>Qatnashish darajasi</p>
+                        <strong id="attendancePercent">100%</strong>
+                    </div>
+
+                    <span>1 ta belgilangan dars</span>
+                </div>
+
+                <div class="progress">
+                    <div id="progressBar"></div>
+                </div>
+
+                <div class="attendance-stats">
+
+                    <div class="attendance-stat green">
+                        <span>● Qatnashgan</span>
+                        <strong id="presentCount">1</strong>
+                    </div>
+
+                    <div class="attendance-stat orange">
+                        <span>● Kechikkan</span>
+                        <strong id="lateCount">0</strong>
+                    </div>
+
+                    <div class="attendance-stat blue">
+                        <span>● Sababli</span>
+                        <strong id="excusedCount">0</strong>
+                    </div>
+
+                    <div class="attendance-stat red">
+                        <span>● Qoldirgan</span>
+                        <strong id="absentCount">0</strong>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="attendance-card explanation">
+
+            <div class="card-header">
+                <h2>Ko‘rsatkich izohi</h2>
+            </div>
+
+            <div class="explanation-list">
+
+                <div class="explanation-item green">
+                    <span>✓</span>
+                    <p>Qatnashgan</p>
+                    <strong>1 ta</strong>
+                </div>
+
+                <div class="explanation-item orange">
+                    <span>◷</span>
+                    <p>Kechikkan</p>
+                    <strong>0 ta</strong>
+                </div>
+
+                <div class="explanation-item red">
+                    <span>×</span>
+                    <p>Sababsiz qoldirilgan</p>
+                    <strong>0 ta</strong>
+                </div>
+
+                <div class="explanation-item blue">
+                    <span>♙</span>
+                    <p>Sababli qoldirilgan</p>
+                    <strong>0 ta</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+    <script src="./hj.js"></script>
+</body>
+</html>

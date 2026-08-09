@@ -1,0 +1,1244 @@
+/* =========================
+   DAVOMAT SAHIFASI
+========================= */
+
+.attendance-page {
+    width: 100%;
+    padding: 28px 20px 50px;
+}
+
+
+/* HERO */
+
+.attendance-hero {
+    min-height: 190px;
+
+    padding: 36px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    position: relative;
+
+    border: 1px solid #292929;
+    border-radius: 32px;
+
+    background:
+        radial-gradient(
+            circle at 85% 50%,
+            #25133c,
+            transparent 45%
+        ),
+        radial-gradient(
+            circle at 35% 100%,
+            #0c2420,
+            transparent 35%
+        ),
+        #151515;
+}
+
+.attendance-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 18px;
+
+    background: #7025f5;
+
+    color: white;
+
+    font-size: 28px;
+}
+
+.page-label {
+    display: inline-block;
+
+    padding: 5px 12px;
+
+    border-radius: 15px;
+
+    background: #292929;
+
+    color: white;
+
+    font-size: 13px;
+}
+
+.attendance-hero h1 {
+    margin: 10px 0 8px;
+
+    font-family: Georgia, serif;
+
+    font-size: 38px;
+}
+
+.attendance-hero p {
+    color: #999;
+
+    font-size: 15px;
+}
+
+.refresh-btn {
+    position: absolute;
+
+    right: 35px;
+    top: 75px;
+
+    padding: 10px 18px;
+
+    border: 1px solid #454545;
+    border-radius: 22px;
+
+    background: #202020;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 14px;
+}
+
+.refresh-btn:hover {
+    background: #292929;
+}
+
+
+/* GRID */
+
+.attendance-grid {
+    width: 100%;
+
+    margin-top: 22px;
+
+    display: grid;
+
+    grid-template-columns: 2fr 1.2fr;
+
+    gap: 22px;
+}
+
+
+/* CARD */
+
+.attendance-card {
+    overflow: hidden;
+
+    border: 1px solid #292929;
+
+    border-radius: 18px;
+
+    background: #151515;
+}
+
+
+/* HEADER */
+
+.card-header {
+    height: 77px;
+
+    padding: 0 26px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #292929;
+
+    background: #101b18;
+}
+
+.card-header h2 {
+    font-family: Georgia, serif;
+
+    font-size: 20px;
+
+    color: white;
+}
+
+.card-header span {
+    padding: 6px 12px;
+
+    border: 1px solid #363636;
+
+    border-radius: 18px;
+
+    color: #ddd;
+
+    font-size: 12px;
+}
+
+
+/* CONTENT */
+
+.attendance-content {
+    padding: 45px 26px 70px;
+}
+
+.attendance-title {
+    display: flex;
+
+    align-items: end;
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+}
+
+.attendance-title p {
+    margin-bottom: 7px;
+
+    color: #999;
+
+    font-size: 14px;
+}
+
+.attendance-title strong {
+    font-family: Georgia, serif;
+
+    font-size: 44px;
+}
+
+.attendance-title > span {
+    color: #999;
+
+    font-size: 13px;
+}
+
+
+/* PROGRESS */
+
+.progress {
+    width: 100%;
+    height: 15px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: #292929;
+}
+
+#progressBar {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 20px;
+
+    background: #eee;
+
+    transition: width .5s ease;
+}
+
+
+/* STATS */
+
+.attendance-stats {
+    margin-top: 25px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+}
+
+.attendance-stat {
+    padding: 20px 15px;
+
+    border-radius: 16px;
+
+    background: #202020;
+}
+
+.attendance-stat span {
+    display: block;
+
+    margin-bottom: 14px;
+
+    color: #999;
+
+    font-size: 13px;
+}
+
+.attendance-stat strong {
+    font-family: Georgia, serif;
+
+    font-size: 24px;
+}
+
+.green span {
+    color: #999;
+}
+
+.green span::first-letter {
+    color: #00c98b;
+}
+
+.orange span {
+    color: #999;
+}
+
+.blue span {
+    color: #999;
+}
+
+.red span {
+    color: #999;
+}
+
+
+/* IZOH */
+
+.explanation {
+    background: #151515;
+}
+
+.explanation .card-header {
+    background: #151515;
+}
+
+.explanation-list {
+    padding: 44px 26px 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+.explanation-item {
+    min-height: 56px;
+
+    padding: 0 17px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    border-radius: 16px;
+
+    background: #202020;
+}
+
+.explanation-item > span {
+    width: 22px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+}
+
+.explanation-item p {
+    flex: 1;
+
+    color: #999;
+
+    font-size: 15px;
+}
+
+.explanation-item strong {
+    font-size: 14px;
+}
+
+.explanation-item.green > span {
+    color: #00c98b;
+}
+
+.explanation-item.orange > span {
+    color: #ff9d00;
+}
+
+.explanation-item.red > span {
+    color: #ff3045;
+}
+
+.explanation-item.blue > span {
+    color: #00a9ff;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .attendance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .attendance-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .attendance-page {
+        padding: 15px 10px;
+    }
+
+    .attendance-hero {
+        padding: 25px;
+
+        align-items: flex-start;
+    }
+
+    .attendance-hero h1 {
+        font-size: 28px;
+    }
+
+    .refresh-btn {
+        position: static;
+
+        margin-left: auto;
+    }
+
+    .attendance-stats {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #080808;
+    color: #f5f5f5;
+    font-family: Georgia, "Times New Roman", serif;
+    overflow-x: hidden;
+}
+
+/* =========================
+   ASOSIY APP
+========================= */
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-columns: 310px minmax(0, 1fr);
+
+    background: #080808;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    width: 310px;
+    min-height: 100vh;
+
+    position: sticky;
+    top: 0;
+
+    padding: 28px 22px;
+
+    background:
+        radial-gradient(
+            circle at 20% 0%,
+            rgba(120, 70, 170, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #1b1c1d,
+            #111213
+        );
+
+    border-right: 1px solid #303033;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 10;
+}
+
+
+/* LOGO */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 10px 8px 27px;
+
+    border-bottom: 1px solid #353538;
+}
+
+.brand-logo {
+    width: 66px;
+    height: 66px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background: #282034;
+    color: #a96cff;
+
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.brand h2 {
+    font-size: 27px;
+}
+
+.brand p {
+    margin-top: 4px;
+    color: #888;
+    font-size: 14px;
+}
+
+
+/* USER */
+
+.user-box {
+    margin-top: 27px;
+
+    min-height: 90px;
+
+    padding: 17px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    border-radius: 20px;
+
+    background: #252526;
+}
+
+.user-avatar {
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #291d40;
+    color: #a96cff;
+
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.user-box h3 {
+    font-size: 18px;
+}
+
+.user-box p {
+    margin-top: 4px;
+    color: #85858a;
+}
+
+
+/* MENU */
+
+.menu-title {
+    margin: 55px 0 18px;
+
+    padding-left: 45px;
+
+    color: #85858a;
+
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-item {
+    width: 100%;
+    height: 58px;
+
+    padding: 0 17px;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    border-radius: 18px;
+
+    color: #aaa;
+    text-decoration: none;
+
+    transition: 0.2s;
+}
+
+.menu-item span {
+    width: 35px;
+
+    flex-shrink: 0;
+
+    text-align: center;
+
+    font-size: 22px;
+}
+
+.menu-item b {
+    font-size: 16px;
+}
+
+.menu-item:hover,
+.menu-item.active {
+    color: #fff;
+
+    background: #29272c;
+
+    border: 1px solid #514b58;
+}
+
+
+/* PROFILE */
+
+.profile {
+    width: 100%;
+    min-height: 78px;
+
+    margin-top: auto;
+    padding: 10px 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    border: 1px solid #353539;
+    border-radius: 20px;
+
+    background: #202123;
+}
+
+.profile-avatar {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #291d40;
+    color: #a96cff;
+
+    font-weight: bold;
+}
+
+.profile-info {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-info strong {
+    font-size: 15px;
+}
+
+.profile-info small {
+    margin-top: 4px;
+    color: #85858a;
+}
+
+.dots {
+    margin-left: auto;
+
+    color: #999;
+    font-size: 24px;
+}
+
+
+/* =========================
+   O'NG TOMON
+========================= */
+
+.main-content {
+    width: 100%;
+    min-width: 0;
+
+    padding: 18px 30px 50px;
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   TOPBAR
+========================= */
+
+.topbar {
+    width: 100%;
+    height: 70px;
+
+    padding: 10px 18px;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    border: 1px solid #252528;
+    border-radius: 22px;
+
+    background: #090909;
+}
+
+.sidebar-btn,
+.theme-btn {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    border: 1px solid #303033;
+    border-radius: 15px;
+
+    background: #181819;
+    color: white;
+
+    font-size: 21px;
+
+    cursor: pointer;
+}
+
+.search {
+    width: 480px;
+    max-width: 50%;
+
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0 16px;
+
+    border: 1px solid #333337;
+    border-radius: 17px;
+
+    background: #171718;
+}
+
+.search span {
+    color: #888;
+    font-size: 23px;
+}
+
+.search input {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+    color: white;
+
+    font-size: 16px;
+}
+
+.server {
+    margin-left: auto;
+
+    padding: 10px 16px;
+
+    white-space: nowrap;
+
+    border: 1px solid #075c42;
+    border-radius: 20px;
+
+    color: #00c98b;
+
+    font-size: 14px;
+}
+
+.server span {
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    margin-right: 4px;
+
+    border-radius: 50%;
+    background: #00d995;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    width: 100%;
+    min-height: 192px;
+
+    margin-top: 30px;
+    padding: 36px;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+
+    border: 1px solid #35333a;
+    border-radius: 32px;
+
+    background:
+        radial-gradient(
+            circle at 90% 40%,
+            #281744,
+            transparent 50%
+        ),
+        linear-gradient(
+            120deg,
+            #161817,
+            #17131e
+        );
+}
+
+.hero-icon {
+    width: 60px;
+    height: 60px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 19px;
+
+    background: #6924ff;
+
+    font-size: 28px;
+}
+
+.hero > div:nth-child(2) {
+    min-width: 0;
+}
+
+.label {
+    display: inline-block;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    background: #29282a;
+
+    font-size: 14px;
+}
+
+.hero h1 {
+    margin-top: 12px;
+
+    font-size: clamp(30px, 3vw, 40px);
+}
+
+.hero p {
+    margin-top: 10px;
+
+    color: #999;
+
+    font-size: 17px;
+}
+
+.refresh {
+    margin-left: auto;
+
+    flex-shrink: 0;
+
+    padding: 11px 18px;
+
+    border: 1px solid #44404a;
+    border-radius: 22px;
+
+    background: #1c1b1d;
+    color: white;
+
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   DAVOMAT QISMI
+========================= */
+
+.attendance-grid {
+    width: 100%;
+
+    margin-top: 24px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.65fr)
+        minmax(300px, 1fr);
+
+    gap: 24px;
+}
+
+.attendance-card,
+.info-card {
+    width: 100%;
+    min-width: 0;
+
+    overflow: hidden;
+
+    border: 1px solid #29292b;
+    border-radius: 20px;
+
+    background: #171717;
+}
+
+
+/* HEADER */
+
+.card-header {
+    min-height: 76px;
+
+    padding: 22px 26px;
+
+    display: flex;
+    align-items: center;
+
+    border-bottom: 1px solid #303033;
+}
+
+.card-header h2 {
+    font-size: 19px;
+}
+
+.card-header span {
+    margin-left: auto;
+
+    padding: 5px 12px;
+
+    border: 1px solid #38383b;
+    border-radius: 18px;
+
+    color: #ccc;
+    font-size: 13px;
+}
+
+.card-header.green {
+    background: rgba(0, 90, 65, .18);
+}
+
+
+/* DAVOMAT BODY */
+
+.attendance-body {
+    padding: 46px 26px;
+}
+
+.attendance-title {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.attendance-title p {
+    margin-bottom: 8px;
+    color: #888;
+}
+
+.attendance-title strong {
+    font-size: 43px;
+}
+
+.attendance-title > span {
+    color: #999;
+}
+
+
+/* PROGRESS */
+
+.progress {
+    width: 100%;
+    height: 15px;
+
+    margin-top: 25px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: #e5e5e5;
+}
+
+#progressBar {
+    width: 100%;
+    height: 100%;
+
+    background: #e5e5e5;
+}
+
+
+/* STATS */
+
+.stats {
+    width: 100%;
+
+    margin-top: 25px;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+.stat {
+    min-width: 0;
+
+    padding: 22px 15px;
+
+    border-radius: 17px;
+
+    background: #202020;
+}
+
+.stat p {
+    display: inline;
+
+    margin-left: 5px;
+
+    color: #aaa;
+}
+
+.stat strong {
+    display: block;
+
+    margin-top: 12px;
+
+    font-size: 25px;
+}
+
+.dot {
+    display: inline-block;
+
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+}
+
+.green-dot {
+    background: #00d994;
+}
+
+.orange-dot {
+    background: #ff9d00;
+}
+
+.blue-dot {
+    background: #009ff0;
+}
+
+.red-dot {
+    background: #ff3447;
+}
+
+
+/* =========================
+   IZOH
+========================= */
+
+.info-list {
+    padding: 35px 26px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-item {
+    width: 100%;
+    min-height: 58px;
+
+    padding: 0 17px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    border-radius: 18px;
+
+    background: #202020;
+
+    color: #aaa;
+}
+
+.info-item strong {
+    margin-left: auto;
+    color: white;
+}
+
+.info-icon {
+    font-size: 20px;
+}
+
+.green-text {
+    color: #00d994;
+}
+
+.orange-text {
+    color: #ff9d00;
+}
+
+.blue-text {
+    color: #009ff0;
+}
+
+.red-text {
+    color: #ff3447;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1100px) {
+
+    .app {
+        grid-template-columns: 270px minmax(0, 1fr);
+    }
+
+    .sidebar {
+        width: 270px;
+    }
+
+    .main-content {
+        padding: 15px 20px 40px;
+    }
+
+    .attendance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search {
+        max-width: 40%;
+    }
+}
+
+
+/* =========================
+   TELEFON
+========================= */
+
+@media (max-width: 750px) {
+
+    .app {
+        display: block;
+    }
+
+    .sidebar {
+        width: 280px;
+        height: 100vh;
+
+        position: fixed;
+        left: 0;
+        top: 0;
+
+        transform: translateX(-105%);
+
+        transition: transform .3s ease;
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        width: 100%;
+        margin: 0;
+        padding: 12px;
+    }
+
+    .topbar {
+        height: 62px;
+    }
+
+    .search {
+        width: auto;
+        max-width: none;
+        flex: 1;
+    }
+
+    .server {
+        display: none;
+    }
+
+    .hero {
+        padding: 25px;
+        flex-direction: column;
+    }
+
+    .refresh {
+        margin-left: 0;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =========================
+   JUDA KICHIK EKRAN
+========================= */
+
+@media (max-width: 500px) {
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .attendance-title {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}

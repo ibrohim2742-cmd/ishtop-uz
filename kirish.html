@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ish top uz</title>
+    <link rel="stylesheet" href="./kirish.css">
+</head>
+<body style="background-color: black;">
+    <aside class="sidebar">
+
+    <div class="brand">
+        <div class="brand-logo">IS</div>
+
+        <div>
+            <h2>IshTop</h2>
+            <p>Ish qidirish platformasi</p>
+        </div>
+    </div>
+
+    <div class="role-box">
+        <div class="role-icon">💼</div>
+
+        <div>
+            <strong>Ish izlovchi</strong>
+            <small>Foydalanuvchi roli</small>
+        </div>
+    </div>
+
+    <p class="menu-title">ASOSIY MENYU</p>
+
+    <nav class="menu">
+
+        <a href="./kirish.html" class="menu-item active">
+            <span>▦</span>
+            Boshqaruv paneli
+        </a>
+
+        <a href="./guruxlar.html" class="menu-item">
+            <span>⌕</span>
+            Ish qidirish
+        </a>
+
+        <a href="./hj.html" class="menu-item">
+            <span>♡</span>
+            Saqlangan ishlar
+        </a>
+
+        <a href="./reyt.html" class="menu-item">
+            <span>▤</span>
+            Arizalarim
+        </a>
+
+        <a href="#" class="menu-item">
+            <span>✉</span>
+            Xabarlar
+        </a>
+
+    </nav>
+
+    <p class="menu-title second-title">BOSHQA</p>
+
+    <nav class="menu">
+
+        <a href="#" class="menu-item">
+            <span>⚙</span>
+            Sozlamalar
+        </a>
+
+        <a href="#" class="menu-item">
+            <span>?</span>
+            Yordam
+        </a>
+
+    </nav>
+
+
+    <div class="profile">
+
+        <div class="profile-avatar">
+            IS
+            <span></span>
+        </div>
+
+        <div class="profile-info">
+            <strong>Ibrohim Sultonov</strong>
+            <small>Ish izlovchi</small>
+        </div>
+
+        <button class="profile-btn">⌃</button>
+
+    </div>
+
+</aside>
+<main class="dashboard">
+
+    <!-- HEADER -->
+    <section class="dashboard-header">
+
+        <div>
+            <span class="cabinet-badge">
+                ✦ &nbsp; Ish izlovchi kabineti
+            </span>
+
+            <h1>Salom, Ibrohim!</h1>
+
+            <p>
+                Bugungi mos ishlaringiz va arizalaringiz tayyor.
+            </p>
+        </div>
+
+        <div class="header-actions">
+
+            <span class="updated">
+                Yangilandi: <b id="updateTime"></b>
+            </span>
+
+            <button class="refresh-btn" id="refreshBtn">
+                ↻ &nbsp; Yangilash
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- STATISTIKA -->
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <div class="stat-icon purple">
+                💼
+            </div>
+
+            <div>
+                <p>Mos ishlar</p>
+                <strong>24</strong>
+                <small> ta</small>
+            </div>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon green">
+                📩
+            </div>
+
+            <div>
+                <p>Yuborilgan arizalar</p>
+                <strong>8</strong>
+                <small> ta</small>
+            </div>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon orange">
+                ❤️
+            </div>
+
+            <div>
+                <p>Saqlangan ishlar</p>
+                <strong>12</strong>
+                <small> ta</small>
+            </div>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon blue">
+                🏆
+            </div>
+
+            <div>
+                <p>Profil ko‘rishlari</p>
+                <strong>36</strong>
+                <small> ta</small>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ASOSIY QISM -->
+    <section class="dashboard-grid">
+
+
+        <!-- ISHLAR -->
+        <div class="jobs-panel">
+
+            <div class="panel-header">
+
+                <div>
+                    <h2>🔎 Tavsiya etilgan ishlar</h2>
+
+                    <p>
+                        Sizning profilingizga mos vakansiyalar
+                    </p>
+                </div>
+
+                <button class="all-btn">
+                    Barchasini ko‘rish →
+                </button>
+
+            </div>
+
+
+            <div class="jobs-list">
+
+
+                <!-- JOB 1 -->
+                <div class="job-card">
+
+                    <div class="company-logo">
+                        IT
+                    </div>
+
+                    <div class="job-info">
+
+                        <h3>Frontend Developer</h3>
+
+                        <p>
+                            Tech Solutions
+                        </p>
+
+                        <div class="job-tags">
+                            <span>💻 JavaScript</span>
+                            <span>🏠 Remote</span>
+                            <span>⏱ Full-time</span>
+                        </div>
+
+                    </div>
+
+                    <div class="job-price">
+
+                        <strong>
+                            8–15 mln
+                        </strong>
+
+                        <small>
+                            so‘m / oy
+                        </small>
+
+                        <button>
+                            Ariza berish
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- JOB 2 -->
+                <div class="job-card">
+
+                    <div class="company-logo orange-logo">
+                        DS
+                    </div>
+
+                    <div class="job-info">
+
+                        <h3>Web Dasturchi</h3>
+
+                        <p>
+                            Digital Solutions
+                        </p>
+
+                        <div class="job-tags">
+                            <span>🌐 HTML</span>
+                            <span>🎨 CSS</span>
+                            <span>⚡ JavaScript</span>
+                        </div>
+
+                    </div>
+
+                    <div class="job-price">
+
+                        <strong>
+                            6–12 mln
+                        </strong>
+
+                        <small>
+                            so‘m / oy
+                        </small>
+
+                        <button>
+                            Ariza berish
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- JOB 3 -->
+                <div class="job-card">
+
+                    <div class="company-logo blue-logo">
+                        AD
+                    </div>
+
+                    <div class="job-info">
+
+                        <h3>Junior Developer</h3>
+
+                        <p>
+                            App Development
+                        </p>
+
+                        <div class="job-tags">
+                            <span>💻 React</span>
+                            <span>📍 Toshkent</span>
+                            <span>🕐 09:00–18:00</span>
+                        </div>
+
+                    </div>
+
+                    <div class="job-price">
+
+                        <strong>
+                            5–9 mln
+                        </strong>
+
+                        <small>
+                            so‘m / oy
+                        </small>
+
+                        <button>
+                            Ariza berish
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- O'NG PANEL -->
+        <div class="side-panel">
+
+            <div class="panel-title">
+
+                <h2>📊 Profil holati</h2>
+
+                <span>
+                    85%
+                </span>
+
+            </div>
+
+            <p>
+                Profilingizni to‘ldiring va ish beruvchilar
+                sizni osonroq topishsin.
+            </p>
+
+            <div class="progress">
+                <span></span>
+            </div>
+
+
+            <div class="profile-items">
+
+                <div>
+                    <span>✓</span>
+                    Shaxsiy ma'lumotlar
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Ish tajribasi
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Ko‘nikmalar
+                </div>
+
+                <div class="not-complete">
+                    <span>!</span>
+                    Portfolio qo‘shish
+                </div>
+
+            </div>
+
+            <button class="profile-btn">
+                Profilni to‘ldirish →
+            </button>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- ARIZALAR -->
+    <section class="applications">
+
+        <div class="panel-header">
+
+            <div>
+                <h2>📩 Mening arizalarim</h2>
+
+                <p>
+                    Yuborgan ish arizalaringiz holati
+                </p>
+            </div>
+
+            <button class="all-btn">
+                Barchasi →
+            </button>
+
+        </div>
+
+
+        <div class="application-row">
+
+            <div>
+                <strong>Frontend Developer</strong>
+                <small>Tech Solutions</small>
+            </div>
+
+            <span class="status-pending">
+                Ko‘rib chiqilmoqda
+            </span>
+
+            <small>
+                2 kun oldin
+            </small>
+
+        </div>
+
+
+        <div class="application-row">
+
+            <div>
+                <strong>Web Dasturchi</strong>
+                <small>Digital Solutions</small>
+            </div>
+
+            <span class="status-success">
+                Suhbatga taklif
+            </span>
+
+            <small>
+                4 kun oldin
+            </small>
+
+        </div>
+
+    </section>
+
+</main>
+<div class="isktop">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-box">IT</div>
+
+            <div>
+                <h2>IshTop</h2>
+                <p>Ish topish platformasi</p>
+            </div>
+        </div>
+
+        <div class="profile-mini">
+            <div class="avatar">IS</div>
+
+            <div>
+                <h3>Ibrohim</h3>
+                <span>Ish izlovchi</span>
+            </div>
+        </div>
+
+        <div class="menu-title">ASOSIY</div>
+
+        <a class="menu active" href="#">
+            <span>▦</span>
+            Boshqaruv paneli
+        </a>
+
+        <a class="menu" href="#">
+            <span>⌕</span>
+            Ish qidirish
+        </a>
+
+        <a class="menu" href="#">
+            <span>♡</span>
+            Saqlangan ishlar
+        </a>
+
+        <a class="menu" href="#">
+            <span>▤</span>
+            Arizalarim
+        </a>
+
+        <a class="menu" href="#">
+            <span>✉</span>
+            Xabarlar
+        </a>
+
+        <div class="menu-title other">BOSHQA</div>
+
+        <a class="menu" href="#">
+            <span>⚙</span>
+            Sozlamalar
+        </a>
+
+        <a class="menu" href="#">
+            <span>?</span>
+            Yordam
+        </a>
+
+        <div class="sidebar-bottom">
+            <div class="avatar small">IS</div>
+
+            <div>
+                <b>Ibrohim Sultonov</b>
+                <small>Web Developer</small>
+            </div>
+
+            <span>⋮</span>
+        </div>
+
+    </aside>
+
+
+    <main class="content">
+
+        <section class="welcome">
+
+            <div>
+                <span class="badge">✦ ISH IZLOVCHI KABINETI</span>
+
+                <h1>Salom, Ibrohim!</h1>
+
+                <p>
+                    Siz uchun mos ishlar va natijalaringiz shu yerda.
+                </p>
+            </div>
+
+            <div class="update">
+                <span>Yangilandi: hozir</span>
+                <button>↻ Yangilash</button>
+            </div>
+
+        </section>
+
+
+        <section class="statistics">
+
+            <div class="stat-card">
+                <div class="icon purple">💼</div>
+
+                <div>
+                    <span>Topilgan ishlar</span>
+                    <h2>24</h2>
+                    <small>ta yangi vakansiya</small>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="icon green">✓</div>
+
+                <div>
+                    <span>Yuborilgan arizalar</span>
+                    <h2>12</h2>
+                    <small>ta ariza</small>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="icon orange">★</div>
+
+                <div>
+                    <span>Profil reytingi</span>
+                    <h2>92</h2>
+                    <small>/ 100 ball</small>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="icon blue">🏆</div>
+
+                <div>
+                    <span>Reytingdagi o‘rin</span>
+                    <h2>6</h2>
+                    <small>-o‘rin</small>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="main-grid">
+
+            <div class="box jobs">
+
+                <div class="box-title">
+                    <div>
+                        <h2>🔎 Sizga mos ishlar</h2>
+                        <p>Ko‘nikmalaringizga mos vakansiyalar</p>
+                    </div>
+
+                    <a href="#">Barchasi →</a>
+                </div>
+
+
+                <div class="job">
+
+                    <div class="company purple-company">
+                        U
+                    </div>
+
+                    <div class="job-info">
+                        <h3>Frontend Developer</h3>
+                        <p>UzTech · Toshkent</p>
+
+                        <div class="tags">
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>Remote</span>
+                        </div>
+                    </div>
+
+                    <div class="salary">
+                        <b>8–12 mln</b>
+                        <small>so‘m / oy</small>
+                        <button>Ariza berish</button>
+                    </div>
+
+                </div>
+
+
+                <div class="job">
+
+                    <div class="company orange-company">
+                        T
+                    </div>
+
+                    <div class="job-info">
+                        <h3>Web Developer</h3>
+                        <p>Tech Group · Jizzax</p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="salary">
+                        <b>6–10 mln</b>
+                        <small>so‘m / oy</small>
+                        <button>Ariza berish</button>
+                    </div>
+
+                </div>
+
+
+                <div class="job">
+
+                    <div class="company blue-company">
+                        D
+                    </div>
+
+                    <div class="job-info">
+                        <h3>Junior Programmer</h3>
+                        <p>Digital Uz · Toshkent</p>
+
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Git</span>
+                        </div>
+                    </div>
+
+                    <div class="salary">
+                        <b>5–8 mln</b>
+                        <small>so‘m / oy</small>
+                        <button>Ariza berish</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="box profile">
+
+                <div class="box-title">
+                    <div>
+                        <h2>👤 Profil holati</h2>
+                        <p>Profilingiz tayyorligi</p>
+                    </div>
+
+                    <span class="good">A’lo</span>
+                </div>
+
+
+                <div class="profile-body">
+
+                    <div class="circle">
+                        <strong>92</strong>
+                        <span>100 dan</span>
+                    </div>
+
+                    <h3>Profilingiz juda yaxshi!</h3>
+
+                    <p>
+                        Profilingizni to‘liq saqlang va
+                        ko‘proq ish beruvchilarga ko‘rining.
+                    </p>
+
+                    <div class="progress">
+                        <i></i>
+                    </div>
+
+                    <div class="points">
+                        <span>Profil <b>40/40</b></span>
+                        <span>Ko‘nikmalar <b>30/30</b></span>
+                        <span>Tajriba <b>22/30</b></span>
+                    </div>
+
+                    <button class="edit">
+                        Profilni tahrirlash →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="bottom-grid">
+
+            <div class="box analytics">
+
+                <div class="box-title">
+                    <div>
+                        <h2>📩 Arizalar holati</h2>
+                        <p>Yuborgan arizalaringiz</p>
+                    </div>
+                </div>
+
+                <div class="donut">
+                    <div>
+                        <strong>12</strong>
+                        <span>ariza</span>
+                    </div>
+                </div>
+
+                <div class="legend">
+
+                    <div>
+                        <span class="dot green"></span>
+                        Qabul qilingan
+                        <b>3</b>
+                    </div>
+
+                    <div>
+                        <span class="dot orange"></span>
+                        Ko‘rib chiqilmoqda
+                        <b>6</b>
+                    </div>
+
+                    <div>
+                        <span class="dot blue"></span>
+                        Suhbatga chaqirilgan
+                        <b>2</b>
+                    </div>
+
+                    <div>
+                        <span class="dot red"></span>
+                        Rad etilgan
+                        <b>1</b>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="box analytics">
+
+                <div class="box-title">
+                    <div>
+                        <h2>📈 Ko‘nikmalar</h2>
+                        <p>Ishlarga moslik darajasi</p>
+                    </div>
+                </div>
+
+                <div class="skills">
+
+                    <div class="skill">
+                        <span>JavaScript</span>
+                        <div><i style="width:90%"></i></div>
+                        <b>90%</b>
+                    </div>
+
+                    <div class="skill">
+                        <span>HTML / CSS</span>
+                        <div><i style="width:95%"></i></div>
+                        <b>95%</b>
+                    </div>
+
+                    <div class="skill">
+                        <span>React</span>
+                        <div><i style="width:70%"></i></div>
+                        <b>70%</b>
+                    </div>
+
+                    <div class="skill">
+                        <span>Git</span>
+                        <div><i style="width:65%"></i></div>
+                        <b>65%</b>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="box analytics">
+
+                <div class="box-title">
+                    <div>
+                        <h2>🏆 Profil reytingi</h2>
+                        <p>Ish beruvchilar orasidagi ko‘rsatkich</p>
+                    </div>
+
+                    <span class="good">A’lo</span>
+                </div>
+
+                <div class="rating">
+
+                    <div class="rating-circle">
+                        <strong>92</strong>
+                        <span>/100</span>
+                    </div>
+
+                    <div>
+                        <h3>Profilingiz kuchli!</h3>
+
+                        <p>
+                            Sizning profilingiz ish beruvchilar
+                            uchun yaxshi ko‘rsatkichga ega.
+                        </p>
+
+                        <div class="rating-bar">
+                            <i></i>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="box analytics">
+
+                <div class="box-title">
+                    <div>
+                        <h2>🏅 Ish izlovchilar reytingi</h2>
+                        <p>Platformadagi reyting</p>
+                    </div>
+
+                    <a href="#">Barchasi →</a>
+                </div>
+
+
+                <div class="ranking">
+
+                    <div class="rank">
+                        <b>#1</b>
+
+                        <div class="rank-avatar">
+                            AS
+                        </div>
+
+                        <div>
+                            <strong>Ali Saidov</strong>
+                            <small>Frontend Developer</small>
+                        </div>
+
+                        <span>97 ball</span>
+                    </div>
+
+
+                    <div class="rank selected">
+                        <b>#6</b>
+
+                        <div class="rank-avatar">
+                            IS
+                        </div>
+
+                        <div>
+                            <strong>Ibrohim Sultonov</strong>
+                            <small>Web Developer · Siz</small>
+                        </div>
+
+                        <span>92 ball</span>
+                    </div>
+
+
+                    <div class="rank">
+                        <b>#7</b>
+
+                        <div class="rank-avatar">
+                            JM
+                        </div>
+
+                        <div>
+                            <strong>Jasur Mirzaev</strong>
+                            <small>Backend Developer</small>
+                        </div>
+
+                        <span>90 ball</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+    <script src="./kirish.js"></script>
+</body>
+</html>
